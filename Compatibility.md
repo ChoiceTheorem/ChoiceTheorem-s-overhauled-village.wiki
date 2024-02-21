@@ -27,7 +27,7 @@ Codes for mods.
 * Normal = Require Lithostitched(Require an add-on for 1.20.1 and below)
 * _Italic_ = Require an add-on(Require an add-on at any version)
 
-### Mods list as of 20 Jan 2024.
+### Mods list as of 21 Febuary 2024.
 * [✓] **Waystone and Bountiful are compatible as is for latest versions of CTOV.**
 * [✓] [Fabric Waystones](https://gist.github.com/ChoiceTheorem/3875c53cac91812b6ba937a9561bf37a)
 * [✓] [Farmer's delight](https://curseforge.com/minecraft/texture-packs/ctov-farmer-delight-compat)
@@ -59,3 +59,5 @@ Codes for mods.
 * [✓] [Rats](https://legacy.curseforge.com/minecraft/texture-packs/ctov-rats-compat)
 * [✓] [Floralis](https://curseforge.com/minecraft/texture-packs/ctov-floralis-compat)
 * [✓] [Create structures](https://curseforge.com/minecraft/texture-packs/ctov-create-structures)
+* [ ] [Mana and Artifice]()
+* [ ] [Ice and Fire]()
