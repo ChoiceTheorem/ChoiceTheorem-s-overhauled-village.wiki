@@ -61,3 +61,5 @@ Codes for mods.
 * [✓] [Create structures](https://curseforge.com/minecraft/texture-packs/ctov-create-structures)
 * [ ] [Mana and Artifice]()
 * [ ] [Ice and Fire]()
+* [ ] [Jewelry]()
+* [ ] [Archer]()
