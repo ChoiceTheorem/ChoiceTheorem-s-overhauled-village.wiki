@@ -63,3 +63,8 @@ Codes for mods.
 * [ ] [Ice and Fire]()
 * [ ] [Jewelry]()
 * [ ] [Archer]()
+* [ ] [Sawmill]()
+* [ ] [Pet Shop]()
+* [ ] [Simply Cat]()
+* [ ] [Vinery]()
+* [ ] [Just more cake]()
