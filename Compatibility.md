@@ -16,6 +16,7 @@ Compatible mods
 * Town&Tower
 * Repurposed structures
 * Better Village
+* "YUNG's Better" mods
 # Other mods: 
 
 Any other mod that doesn't affect villages and villagers will be compatible by default.
