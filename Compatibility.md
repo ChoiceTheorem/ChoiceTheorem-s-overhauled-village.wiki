@@ -25,10 +25,10 @@ Mods that add new villagers will need compatibility packs, which can be found on
 For CTOV 3.4.1 onwards, most mods compatibility requires only lithostitched to work. 
 Codes for mods.
 * **Bold** = Built-in without Lithostitched
-* Normal = Require Lithostitched(Require an add-on for 1.20.1 and below)
+* Normal = Require Lithostitched(Require an add-on for 1.19.2 and below)
 * _Italic_ = Require an add-on(Require an add-on at any version)
 
-### Mods list as of 21 Febuary 2024.
+### Mods list as of 23 June 2024.
 * [✓] **Waystone and Bountiful are compatible as is for latest versions of CTOV.**
 * [✓] [Fabric Waystones](https://gist.github.com/ChoiceTheorem/3875c53cac91812b6ba937a9561bf37a)
 * [✓] [Farmer's delight](https://curseforge.com/minecraft/texture-packs/ctov-farmer-delight-compat)
@@ -60,7 +60,7 @@ Codes for mods.
 * [✓] [Rats](https://legacy.curseforge.com/minecraft/texture-packs/ctov-rats-compat)
 * [✓] [Floralis](https://curseforge.com/minecraft/texture-packs/ctov-floralis-compat)
 * [✓] [Create structures](https://curseforge.com/minecraft/texture-packs/ctov-create-structures)
-* [ ] [Mana and Artifice]()
+* [✓] [Mana and Artifice](https://www.curseforge.com/minecraft/texture-packs/ctov-mana-and-artifice-compatability)
 * [ ] [Ice and Fire]()
 * [ ] [Jewelry]()
 * [ ] [Archer]()
