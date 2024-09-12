@@ -1,4 +1,5 @@
 How to use this datapack:
+
 Download this and edit data/minecraft/worldgen/structure_set/village.json or pillager.json
 Do not changes anything in "structure"
 Scroll down to the bottom of the file edit only these values
@@ -7,8 +8,10 @@ The numbers here are in chunks.
 "separation" is the minimum distance between two structure in the set
 On average, the distance is around an average of two two values.
 Left others as is.
-'''
+
 Example
+
+``` 
 "placement": {
      "type": "minecraft:random_spread",
      "salt": 165745296,
@@ -21,11 +24,13 @@ Example
          "spacing": 32,
          "separation": 8
      }
-'''
-
+```
 Rezip the file as needed and install the datapack as a datapack along with the main mod/datapack.
+
 For Minecraft 1.19:
 https://www.mediafire.com/file/vz6n36i9m71ihfj/ctov-frequency-config-1.19.zip/file
+
 For Minecraft 1.20:
+
 
 For Minecraft 1.21:
