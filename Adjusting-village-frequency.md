@@ -31,6 +31,7 @@ For Minecraft 1.19:
 https://www.mediafire.com/file/vz6n36i9m71ihfj/ctov-frequency-config-1.19.zip/file
 
 For Minecraft 1.20:
-
+https://www.mediafire.com/file/8x675fkdqfr6els/ctov-frequency-config-1.20.zip/file
 
 For Minecraft 1.21:
+https://www.mediafire.com/file/8x675fkdqfr6els/ctov-frequency-config-1.20.zip/file
