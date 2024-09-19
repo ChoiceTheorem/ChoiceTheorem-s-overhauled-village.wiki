@@ -29,7 +29,7 @@ Codes for mods.
 * _Italic_ = Require an add-on(Require an add-on at any version)
 
 ### Mods list as of 26 August 2024.
-* [x] **Waystone, Bountiful, and MCA Reborn are compatible as is for latest versions of CTOV.**
+* [x] **Waystone, Bountiful, Guard villagers and MCA Reborn are compatible as is for latest versions of CTOV.**
 * [x] [Fabric Waystones](https://gist.github.com/ChoiceTheorem/3875c53cac91812b6ba937a9561bf37a)
 * [x] [Farmer's delight](https://curseforge.com/minecraft/texture-packs/ctov-farmer-delight-compat)
 * [x] [More villagers](https://curseforge.com/minecraft/texture-packs/ctov-more-villagers-compat)
