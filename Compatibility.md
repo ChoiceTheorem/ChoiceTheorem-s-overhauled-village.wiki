@@ -28,7 +28,7 @@ Codes for mods.
 * Normal = Require Lithostitched(Require an add-on for 1.19.2 and below)
 * _Italic_ = Require an add-on(Require an add-on at any version)
 
-### Mods list as of 20 October 2024.
+### Mods list as of 12 January 2025.
 * [x] **Waystone, Bountiful, Guard villagers and MCA Reborn are compatible with the latest versions of CTOV.**
 * [x] [Fabric Waystones](https://gist.github.com/ChoiceTheorem/3875c53cac91812b6ba937a9561bf37a)
 * [x] [Farmer's delight](https://curseforge.com/minecraft/texture-packs/ctov-farmer-delight-compat)
@@ -66,12 +66,12 @@ Codes for mods.
 * [x] [Jewelry]()
 * [x] [Archer]()
 * [x] [Rogues & Warriors]()
-* [ ] [Sawmill]()
-* [ ] [Pet Shop]()
-* [ ] [Simply Cat]()
-* [ ] [Vinery]()
+* [x] [Sawmill]()
+* [x] [Pet Shop]()
+* [x] [Simply Cat]()
+* [x] [Vinery]()
 * [ ] [Just more cake]()
-* [ ] [Scorched Guns]()
+* [x] [Scorched Guns]()
 * [ ] [Extended Mushrooms]()
 * [ ] [Create:Dynamic villages]()
-* [ ] [Respawn Obelisk]()
+* [x] [Respawn Obelisk]()
