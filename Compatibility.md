@@ -1,22 +1,27 @@
 # World-generation mods: 
 
 CTOV relies on vanilla biome tags, so almost all world-generation mods will have appropriate CTOV villages in their biomes.
+<details>
+<summary>Compatible mods</summary>
 
-Compatible mods
 * Terralith
 * Oh Biome You'll Go
 * Biomes O'plenty
 * Tectonic
 * Region Unexplored
+</details>
 
 # Structure mods: 
 Various structure mods work well with CTOV. However, it is important to exercise caution when using too many mods, as this can cause instability. 
+<details>
+<summary>Compatible mods</summary>
 
-Compatible mods
 * Town&Tower
 * Repurposed structures
 * Better Village
 * "YUNG's Better" mods
+</details>
+
 # Other mods: 
 
 Any other mod that doesn't affect villages and villagers will be compatible by default.
