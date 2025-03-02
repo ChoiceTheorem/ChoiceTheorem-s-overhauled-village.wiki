@@ -32,27 +32,38 @@ Codes for mods.
 * **Bold** = Built-in without Lithostitched
 * Normal = Require Lithostitched(Require an add-on for 1.19.2 and below)
 * _Italic_ = Require an add-on(Require an add-on at any version)
+* _AON_ = Require an add-on
+### Mods list as of March 2, 2025.
 
-### Mods list as of 12 January 2025.
-* [x] **Waystone, Bountiful, Guard villagers and MCA Reborn are compatible with the latest versions of CTOV.**
-* [x] [Fabric Waystones](https://gist.github.com/ChoiceTheorem/3875c53cac91812b6ba937a9561bf37a)
-* [x] [Farmer's delight](https://curseforge.com/minecraft/texture-packs/ctov-farmer-delight-compat)
+|Mod name           |Compatible?|1.19.x|1.20.x|1.21.x|
+| ------            | :-------: |:----:|:----:|:----:| 
+|**Village decorations**|
+|Waystone           |     Yes   | _AON_|  ✓  |   ✓  |
+|Bountiful          | Yes       | _AON_|  ✓  |  ✓   |
+|Fabric Waystones   |  Yes      |   ✓  |   ✓ |   ✓  |
+|Vending Machine    |     Yes   |   x  |  ✓  |   ✓  |
+|Respawn Obelisk    |     Yes   |   x  |  ✓  |   ✓  |
+|**Farming**|
+|Farmer's delight   | Yes       | _AON_|  ✓  |  ✓   |
+|Croptopia          | Yes       | _AON_|_AON_|  ✓   |
+|Vinery             | WIP       |   x  |  ✓  |   ✓  |
+|Floralis           | Yes       |   x  |  ✓  |   ✓  |
+|Beautify           | Yes       |   x  |  ✓  |   ✓  |
+|**Pillager mod**|
+|All bark All bite  | Yes       |   x  |  ✓  |  ✓   |
+|Savage and Ravage  | Yes       | _AON_|_AON_|  ✓   |
+* [x] **Guard villagers and MCA Reborn are compatible with the latest versions of CTOV.**
 * [x] [More villagers](https://curseforge.com/minecraft/texture-packs/ctov-more-villagers-compat)
-* [x] _[Croptopia](https://curseforge.com/minecraft/texture-packs/ctov-croptopia-compat)_
 * [x] [Friend and Foe](https://curseforge.com/minecraft/texture-packs/ctov-friends-and-foes-compat)
 * [x] [Immersive Engineering](https://curseforge.com/minecraft/texture-packs/ctov-immersive-engineering-compat)
 * [x] [Incubation](https://curseforge.com/minecraft/texture-packs/ctov-incubation-compat)
 * [x] [Chef's delight](https://curseforge.com/minecraft/texture-packs/ctov-chefs-delight-compat)
-* [x] [Beautify](https://curseforge.com/minecraft/texture-packs/ctov-beautify-compat)
 * [x] [Vampirism](https://curseforge.com/minecraft/mc-mods/vampirism-integrations) 
 * [x] [Domestication Innovation](https://curseforge.com/minecraft/texture-packs/ctov-domestication-innovation-compat)
 * [x] [Wizards](https://curseforge.com/minecraft/texture-packs/ctov-wizards-compat)
 * [x] [Villager Plus](https://curseforge.com/minecraft/texture-packs/ctov-villagers-plus-compat) 
 * [x] [Advance peripheral](https://curseforge.com/minecraft/texture-packs/ctov-advanced-peripheral-compat) 
 * [x] [BYG](https://curseforge.com/minecraft/texture-packs/ctov-byg-compat)
-* [x] _[Savage and Ravage](https://curseforge.com/minecraft/texture-packs/ctov-savage-and-ravage-compat)_
-* [x] [Vending Machine](https://curseforge.com/minecraft/texture-packs/ctov-vending-machine-compat)
-* [x] [All bark All bite](https://curseforge.com/minecraft/texture-packs/ctov-all-bark-all-bites-compat)
 * [x] [Gazebos](https://curseforge.com/minecraft/texture-packs/ctov-gazebo-compat)
 * [x] [Paladins & Priests](https://curseforge.com/minecraft/texture-packs/ctov-paladins-priests-compat)
 * [x] [Paragliders](https://curseforge.com/minecraft/texture-packs/ctov-paragliders-compat)
@@ -63,7 +74,6 @@ Codes for mods.
 * [x] [Wares](https://curseforge.com/minecraft/texture-packs/ctov-wares-compatibility-pack)
 * [x] [Etched](https://curseforge.com/minecraft/texture-packs/ctov-etched-compat)
 * [x] [Rats](https://legacy.curseforge.com/minecraft/texture-packs/ctov-rats-compat)
-* [x] [Floralis](https://curseforge.com/minecraft/texture-packs/ctov-floralis-compat)
 * [x] [Create structures](https://curseforge.com/minecraft/texture-packs/ctov-create-structures)
 * [x] [Mana and Artifice](https://www.curseforge.com/minecraft/texture-packs/ctov-mana-and-artifice-compatability)
 * [x] [Ice and Fire]()
@@ -74,9 +84,12 @@ Codes for mods.
 * [x] [Sawmill]()
 * [x] [Pet Shop]()
 * [x] [Simply Cat]()
-* [x] [Vinery]()
-* [ ] [Just more cake]()
+* [x] [Just more cake]()
 * [x] [Scorched Guns]()
 * [ ] [Extended Mushrooms]()
-* [ ] [Create:Dynamic villages]()
-* [x] [Respawn Obelisk]()
+* [ ] [Create: Dynamic villages]()
+* [ ] [Nature spirit]
+* [ ] [Applied Energistics 2]
+* [ ] [Iron's gem 'n jewelry]
+* [ ] [Cobblemon]()
+* [ ] [Skyrim] 
