@@ -1,3 +1,7 @@
+There are two methods for this.
+## 1. Additional configs mods
+From 1.19+, Sparse Structures mod [[Download]](https://modrinth.com/mod/sparsestructures) can be used for setting village frequency. Noted that CTOV and vanilla villages will be affected by your config.
+## 2. The Datapack Method
 How to use this datapack:
 
 Download this and edit data/minecraft/worldgen/structure_set/village.json or pillager.json
