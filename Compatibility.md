@@ -33,7 +33,7 @@ Codes for mods.
 * Normal = Require Lithostitched(Require an add-on for 1.19.2 and below)
 * _Italic_ = Require an add-on(Require an add-on at any version)
 * _AON_ = Require an add-on
-### Mods list as of March 2, 2025.
+### Mods list as of March 4, 2026.
 
 |Mod name           |Compatible?|1.19.x|1.20.x|1.21.x|
 | ------            | :-------: |:----:|:----:|:----:| 
@@ -87,9 +87,13 @@ Codes for mods.
 * [x] [Just more cake]()
 * [x] [Scorched Guns]()
 * [ ] [Extended Mushrooms]()
-* [ ] [Create: Dynamic villages]()
+* [x] [Create: Dynamic villages]()
 * [ ] [Nature spirit]
 * [ ] [Applied Energistics 2]
-* [ ] [Iron's gem 'n jewelry]
-* [ ] [Cobblemon]()
+* [x] [Iron's gem 'n jewelry]
+* [x] [Cobblemon]()
 * [ ] [Skyrim] 
+* [ ] [Let's do Vinery]
+* [x] [Better archeology]
+* [x] [Easel does it]
+* [x] [Muffin's picnic]
