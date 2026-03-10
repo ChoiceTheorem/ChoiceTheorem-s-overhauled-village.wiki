@@ -1,8 +1,8 @@
-# Welcome to the ChoiceTheorem's Overhauled Village Wiki!
+Welcome to the ChoiceTheorem's Overhauled Village Wiki!
 
 **ChoiceTheorem's Overhauled Village (CTOV)** is a comprehensive village and pillager outpost overhaul mod for Minecraft. It reimagines vanilla villages and pillager outposts and introduces new ones across dozens of biomes, all while maintaining a cohesive, immersive aesthetic.
 
-### ✨ Key Features
+# ✨ Key Features
 
 * **Biome-Specific Architecture:** Every village is designed to fit its environment, from the towering heights of the peaks to the humid depths of the jungle.
 * **Modular Compatibility:** Built-in, crash-proof support for major biome mods (Nature's Spirit, Biomes O' Plenty, etc.) using my custom injection system.
