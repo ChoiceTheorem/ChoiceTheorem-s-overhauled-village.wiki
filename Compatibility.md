@@ -23,77 +23,51 @@ Various structure mods work well with CTOV. However, it is important to exercise
 </details>
 
 # Other mods: 
+For these versions, all integrations below are built-in but require Lithostitched to function. Without Lithostitched, these mods will not interact with CTOV structures.
+🛠️ Utility & Town Infrastructure
 
-Any other mod that doesn't affect villages and villagers will be compatible by default.
-Mods that add new villagers will need compatibility packs, which can be found on the CurseForge/Modrinth website for mod integrations.
-## Mod integration
-For CTOV 3.4.1 onwards, most mods compatibility requires only lithostitched to work. 
-Codes for mods.
-* **Bold** = Built-in without Lithostitched
-* Normal = Require Lithostitched(Require an add-on for 1.19.2 and below)
-* _Italic_ = Require an add-on(Require an add-on at any version)
-* _AON_ = Require an add-on
-### Mods list as of March 4, 2026.
+These mods add essential "quality of life" blocks to village centers and specialized houses.
+* Waystones (Blay) / Fabric Waystones: Adds fast-travel hubs to village squares.
+* Bountiful: Integrates bounty boards for localized quests.
+* Vending Machine: Adds trading machines to shops.
+* Respawn Obelisk: Provides a "home" respawn point within settlements.
+* Applied Energistics 2: Adds technical storage components to high-tier houses.
+* Monobank: Integrates banking systems into the village economy.
 
-|Mod name           |Compatible?|1.19.x|1.20.x|1.21.x|
-| ------            | :-------: |:----:|:----:|:----:| 
-|**Village decorations**|
-|Waystone           |     Yes   | _AON_|  ✓  |   ✓  |
-|Bountiful          | Yes       | _AON_|  ✓  |  ✓   |
-|Fabric Waystones   |  Yes      |   ✓  |   ✓ |   ✓  |
-|Vending Machine    |     Yes   |   x  |  ✓  |   ✓  |
-|Respawn Obelisk    |     Yes   |   x  |  ✓  |   ✓  |
-|**Farming**|
-|Farmer's delight   | Yes       | _AON_|  ✓  |  ✓   |
-|Croptopia          | Yes       | _AON_|_AON_|  ✓   |
-|Vinery             | WIP       |   x  |  ✓  |   ✓  |
-|Floralis           | Yes       |   x  |  ✓  |   ✓  |
-|Beautify           | Yes       |   x  |  ✓  |   ✓  |
-|**Pillager mod**|
-|All bark All bite  | Yes       |   x  |  ✓  |  ✓   |
-|Savage and Ravage  | Yes       | _AON_|_AON_|  ✓   |
-* [x] **Guard villagers and MCA Reborn are compatible with the latest versions of CTOV.**
-* [x] [More villagers](https://curseforge.com/minecraft/texture-packs/ctov-more-villagers-compat)
-* [x] [Friend and Foe](https://curseforge.com/minecraft/texture-packs/ctov-friends-and-foes-compat)
-* [x] [Immersive Engineering](https://curseforge.com/minecraft/texture-packs/ctov-immersive-engineering-compat)
-* [x] [Incubation](https://curseforge.com/minecraft/texture-packs/ctov-incubation-compat)
-* [x] [Chef's delight](https://curseforge.com/minecraft/texture-packs/ctov-chefs-delight-compat)
-* [x] [Vampirism](https://curseforge.com/minecraft/mc-mods/vampirism-integrations) 
-* [x] [Domestication Innovation](https://curseforge.com/minecraft/texture-packs/ctov-domestication-innovation-compat)
-* [x] [Wizards](https://curseforge.com/minecraft/texture-packs/ctov-wizards-compat)
-* [x] [Villager Plus](https://curseforge.com/minecraft/texture-packs/ctov-villagers-plus-compat) 
-* [x] [Advance peripheral](https://curseforge.com/minecraft/texture-packs/ctov-advanced-peripheral-compat) 
-* [x] [BYG](https://curseforge.com/minecraft/texture-packs/ctov-byg-compat)
-* [x] [Gazebos](https://curseforge.com/minecraft/texture-packs/ctov-gazebo-compat)
-* [x] [Paladins & Priests](https://curseforge.com/minecraft/texture-packs/ctov-paladins-priests-compat)
-* [x] [Paragliders](https://curseforge.com/minecraft/texture-packs/ctov-paragliders-compat)
-* [x] [Pneumatic craft](https://curseforge.com/minecraft/texture-packs/ctov-pneumaticcraft-repressurized-compat)
-* [x] [Jelly Fishing](https://curseforge.com/minecraft/texture-packs/ctov-jellyfishing-compat)
-* [x] [Iron's Spells 'n Spellbooks](https://curseforge.com/minecraft/texture-packs/ctov-irons-spells-n-spellbooks-compat) 
-* [x] [Monobank](https://curseforge.com/minecraft/texture-packs/ctov-monobank-compatibility-pack)
-* [x] [Wares](https://curseforge.com/minecraft/texture-packs/ctov-wares-compatibility-pack)
-* [x] [Etched](https://curseforge.com/minecraft/texture-packs/ctov-etched-compat)
-* [x] [Rats](https://legacy.curseforge.com/minecraft/texture-packs/ctov-rats-compat)
-* [x] [Create structures](https://curseforge.com/minecraft/texture-packs/ctov-create-structures)
-* [x] [Mana and Artifice](https://www.curseforge.com/minecraft/texture-packs/ctov-mana-and-artifice-compatability)
-* [x] [Ice and Fire]()
-* [x] [Cloud storage]()
-* [x] [Jewelry]()
-* [x] [Archer]()
-* [x] [Rogues & Warriors]()
-* [x] [Sawmill]()
-* [x] [Pet Shop]()
-* [x] [Simply Cat]()
-* [x] [Just more cake]()
-* [x] [Scorched Guns]()
-* [ ] [Extended Mushrooms]()
-* [x] [Create: Dynamic villages]()
-* [ ] [Nature spirit]
-* [ ] [Applied Energistics 2]
-* [x] [Iron's gem 'n jewelry]
-* [x] [Cobblemon]()
-* [ ] [Skyrim] 
-* [ ] [Let's do Vinery]
-* [x] [Better archeology]
-* [x] [Easel does it]
-* [x] [Muffin's picnic]
+🥗 Farming & Cuisine
+
+These integrations swap vanilla crops for modded variants and upgrade village kitchens.
+* Farmer's Delight / Chef's Delight: Adds stoves, crates, and specialized cooking stations.
+* Nature's Spirit: Uses our new ctov:modular_compat for regional wood swaps (e.g., Coconut wood).
+* Croptopia / Let's Do Vinery: Populates gardens with diverse fruits, vegetables, and vineyards.
+* Just More Cake / Muffin's Picnic: Adds decorative and functional food items to bakeries.
+* Incubation: Adds poultry-related blocks to farmsteads.
+
+🧙 Magic & RPG Elements
+
+CTOV provides thematic homes and loot for aspiring wizards and warriors.
+* Iron's Spells 'n Books: Adds scroll tables and wizard-themed decor.
+* Wizards / Paladins & Priests: Provides specialized housing for magic-themed NPCs.
+* Mana and Artifice / Ice and Fire: Integrates rare magical workstations and thematic loot.
+* Vampirism: Adds "darker" aesthetic elements or houses for vampire-related gameplay.
+* Rogues & Warriors / Archer: Adds equipment and training areas for combat classes.
+
+⚙️ Technology & Industry
+
+For players who prefer steam, sparks, and gears over magic.
+* Create / Create: Dynamic Villages: Integrates kinetic components and mechanical aesthetic blocks.
+* Immersive Engineering: Adds industrial lanterns and treated wood accents.
+* PneumaticCraft: Integrates air-pressure-based technology into village workshops.
+* Advanced Peripherals: Adds high-tech computer components to specialized structures.
+
+🐾 Creatures & Companions
+
+Enhances the life within the village with better NPCs and pets.
+* Guard Villagers / MCA Reborn: Fully compatible with CTOV's custom layout for defense and social interaction.
+* Cobblemon: Adds Pokémon-themed centers or aesthetic integration.
+* Domestication Innovation / Pet Shop / Simply Cat: Adds pet-related shops and housing features.
+* Rats: Adds small rodent-related interactions within village streets.
+
+⚠️ A Note on Version 1.19
+
+For users on 1.19.x, none of these categories are built-in. You must download the individual add-on files for each mod you wish to integrate.
